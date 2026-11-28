@@ -1,26 +1,5 @@
 [
   {
-    "signature": "LISTAUSDT|ai|BUY|1793289600000",
-    "symbol": "LISTAUSDT",
-    "indicator": "ai",
-    "entry": "0.0808",
-    "sl": "0.0792",
-    "tp": "0.0840",
-    "rr_ratio": 2.0,
-    "signal_open_ms": 1793289600000,
-    "signal_close_ms": 1793293199999,
-    "deadline_ms": 1793897999999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1793307599999,
-    "hit_price": 0.0782,
-    "created_ms": 1793293599835,
-    "filtered": true,
-    "whatsapp_status": "sent",
-    "sl_touch_ms": 1793306063909,
-    "sl_touch_low": 0.0788,
-    "sl_touch_notified": true
-  },
-  {
     "signature": "SOLVUSDT|ai|BUY|1793343600000",
     "symbol": "SOLVUSDT",
     "indicator": "ai",
@@ -7290,7 +7269,10 @@
     "hit_price": null,
     "created_ms": 1795630113483,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1795885199999,
+    "sl_touch_low": 1.147,
+    "sl_touch_notified": true
   },
   {
     "signature": "PENGUUSDT|supertrend|BUY|1795626000000",
@@ -9236,6 +9218,24 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1795878384238,
+    "filtered": true,
+    "whatsapp_status": "sent"
+  },
+  {
+    "signature": "BFUSDUSDT|ai|BUY|1795881600000",
+    "symbol": "BFUSDUSDT",
+    "indicator": "ai",
+    "entry": "0.9996",
+    "sl": "0.9993",
+    "tp": "0.9998",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1795881600000,
+    "signal_close_ms": 1795885199999,
+    "deadline_ms": 1796489999999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1795885879778,
     "filtered": true,
     "whatsapp_status": "sent"
   }
