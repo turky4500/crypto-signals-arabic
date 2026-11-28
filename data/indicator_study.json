@@ -1,22 +1,5 @@
 [
   {
-    "signature": "BARUSDT|bollinger|1795806000000",
-    "symbol": "BARUSDT",
-    "indicator": "bollinger",
-    "entry": "0.194",
-    "sl": "0.189",
-    "tp": "0.197",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795806000000,
-    "signal_close_ms": 1795809599999,
-    "deadline_ms": 1796414399999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1795895999999,
-    "hit_price": 0.188,
-    "created_ms": 1795809881863,
-    "source": "simulation"
-  },
-  {
     "signature": "BBUSDT|rsi50|1795806000000",
     "symbol": "BBUSDT",
     "indicator": "rsi50",
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1795903583196,
+    "source": "simulation"
+  },
+  {
+    "signature": "USDSUSDT|macd|1795899600000",
+    "symbol": "USDSUSDT",
+    "indicator": "macd",
+    "entry": "1.0007",
+    "sl": "1.0006",
+    "tp": "1.0007",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1795899600000,
+    "signal_close_ms": 1795903199999,
+    "deadline_ms": 1796507999999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1795906874885,
     "source": "simulation"
   }
 ]
