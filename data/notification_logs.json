@@ -1,15 +1,5 @@
 [
   {
-    "ts": 1795270128930,
-    "symbol": "LINKUSDT",
-    "indicator": "supertrend",
-    "message": "🚨 إشارة شراء جديدة\n🪙 العملة: LINKUSDT\n📊 الفريم: 1H\n🟢 الإشارة: BUY / LONG\n💰 سعر رصد الإشارة: 8.677\n🎯 سعر الدخول: 8.677\n🛑 وقف الخسارة: 8.102\n🎯 الهدف: 9.108\n📈 R:R: 1:0.75\n🕐 وقت الإشارة: 4:59 مساءً\n─────────────\nالحكم الشرعي: ✅ مباح",
-    "ok": false,
-    "error": "HTTP 429: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 21\",\"parameters\":{\"retry_after\":21}}",
-    "attempts": 3,
-    "channel": "telegram"
-  },
-  {
     "ts": 1795270139398,
     "symbol": "MARSCOINUSDT",
     "indicator": "supertrend",
@@ -5545,6 +5535,18 @@
     "indicator": "supertrend",
     "status": "pending",
     "message": "⚠️ تنبيه: لمسة سعر الوقف\n🪙 العملة: GIGGLEUSDT\nوصلت العملة إلى سعر الوقف (19.85) داخل شمعة 1H\nلكنها لم تُغلق تحته — ولا تُعتبر خسارة حتى الإغلاق تحت سعر الوقف\n📊 السعر الحالي: 19.81\n🎯 سعر الدخول: 20.98\n🛑 سعر الوقف: 19.85\n🎯 الهدف: 21.82\n🕐 وقت اللمسة: 8:49 مساءً",
+    "ok": true,
+    "error": null,
+    "attempts": 1,
+    "channel": "telegram"
+  },
+  {
+    "ts": 1795889050263,
+    "kind": "resolution",
+    "symbol": "GIGGLEUSDT",
+    "indicator": "supertrend",
+    "status": "sl_hit",
+    "message": "❌ ضرب الوقف — التوصية خسرت\n🪙 العملة: GIGGLEUSDT\n💰 سعر الدخول: 20.98\n🛑 الوقف: ضُرب عند 19.82\n📉 الخسارة: -1R (-5.53%)\n⏱ المدة: يومان و22 ساعة\n🕐 وقت الإشارة: 10:59 مساءً",
     "ok": true,
     "error": null,
     "attempts": 1,
