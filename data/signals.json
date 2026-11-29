@@ -46583,5 +46583,93 @@
       }
     },
     "signature": "XECUSDT|supertrend|BUY|1795971600000"
+  },
+  {
+    "symbol": "ONDOUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1795975200000,
+    "candle_close_ms": 1795978799999,
+    "signal_price": 0.2834,
+    "entry": "0.2834",
+    "sl": "0.2705",
+    "tp": "0.2930",
+    "rr_ratio": 0.75,
+    "confidence": 0.8944,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "9:59 مساءً",
+    "created_at_ms": 1795979182301,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1795979182301,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": 0.97,
+      "h4_ret5_min": null,
+      "h1_rsi": 53.4,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.8944,
+          "risk_pct": 4.552
+        }
+      }
+    },
+    "signature": "ONDOUSDT|supertrend|BUY|1795975200000"
+  },
+  {
+    "symbol": "VETUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1795975200000,
+    "candle_close_ms": 1795978799999,
+    "signal_price": 0.004697,
+    "entry": "0.004697",
+    "sl": "0.004564",
+    "tp": "0.004796",
+    "rr_ratio": 0.75,
+    "confidence": 0.6578,
+    "ema_trend": "bearish",
+    "volume_ok": true,
+    "time_text": "9:59 مساءً",
+    "created_at_ms": 1795979182531,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1795979182531,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -0.3,
+      "h4_ret5_min": null,
+      "h1_rsi": 51.9,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.6578,
+          "risk_pct": 2.832
+        }
+      }
+    },
+    "signature": "VETUSDT|supertrend|BUY|1795975200000"
   }
 ]
