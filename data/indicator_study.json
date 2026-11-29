@@ -1,22 +1,5 @@
 [
   {
-    "signature": "ONTUSDT|awesome|1795809600000",
-    "symbol": "ONTUSDT",
-    "indicator": "awesome",
-    "entry": "0.03552",
-    "sl": "0.03494",
-    "tp": "0.03595",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795809600000,
-    "signal_close_ms": 1795813199999,
-    "deadline_ms": 1796417999999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1795845599999,
-    "hit_price": 0.03468,
-    "created_ms": 1795813553695,
-    "source": "simulation"
-  },
-  {
     "signature": "OPGUSDT|ichimoku|1795809600000",
     "symbol": "OPGUSDT",
     "indicator": "ichimoku",
@@ -71274,9 +71257,9 @@
     "signal_open_ms": 1795881600000,
     "signal_close_ms": 1795885199999,
     "deadline_ms": 1796489999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795914858370,
+    "hit_price": 0.0308,
     "created_ms": 1795885861015,
     "source": "simulation"
   },
@@ -75354,9 +75337,9 @@
     "signal_open_ms": 1795892400000,
     "signal_close_ms": 1795895999999,
     "deadline_ms": 1796500799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795914858370,
+    "hit_price": 0.0308,
     "created_ms": 1795896351143,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1795914367108,
+    "source": "simulation"
+  },
+  {
+    "signature": "METABUSDT|macd|1795910400000",
+    "symbol": "METABUSDT",
+    "indicator": "macd",
+    "entry": "625.59",
+    "sl": "623.92",
+    "tp": "626.84",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1795910400000,
+    "signal_close_ms": 1795913999999,
+    "deadline_ms": 1796518799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1795914926639,
     "source": "simulation"
   }
 ]
