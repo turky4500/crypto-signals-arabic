@@ -46363,5 +46363,93 @@
       }
     },
     "signature": "PYTHUSDT|supertrend|BUY|1795964400000"
+  },
+  {
+    "symbol": "EIGENUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1795968000000,
+    "candle_close_ms": 1795971599999,
+    "signal_price": 0.1047,
+    "entry": "0.1047",
+    "sl": "0.1007",
+    "tp": "0.1077",
+    "rr_ratio": 0.75,
+    "confidence": 0.6116,
+    "ema_trend": "bearish",
+    "volume_ok": true,
+    "time_text": "7:59 مساءً",
+    "created_at_ms": 1795972003017,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1795972003017,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -0.19,
+      "h4_ret5_min": null,
+      "h1_rsi": 51.2,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.6116,
+          "risk_pct": 3.82
+        }
+      }
+    },
+    "signature": "EIGENUSDT|supertrend|BUY|1795968000000"
+  },
+  {
+    "symbol": "NMRUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1795968000000,
+    "candle_close_ms": 1795971599999,
+    "signal_price": 6.98,
+    "entry": "6.98",
+    "sl": "6.78",
+    "tp": "7.13",
+    "rr_ratio": 0.75,
+    "confidence": 0.7111,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "7:59 مساءً",
+    "created_at_ms": 1795972003260,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1795972003260,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -0.29,
+      "h4_ret5_min": null,
+      "h1_rsi": 54.8,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.7111,
+          "risk_pct": 2.865
+        }
+      }
+    },
+    "signature": "NMRUSDT|supertrend|BUY|1795968000000"
   }
 ]
