@@ -8238,7 +8238,10 @@
     "hit_price": null,
     "created_ms": 1795637250485,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1795917599999,
+    "sl_touch_low": 1532.0,
+    "sl_touch_notified": true
   },
   {
     "signature": "ZKUSDT|supertrend|BUY|1795633200000",
@@ -8344,9 +8347,9 @@
     "signal_open_ms": 1795636800000,
     "signal_close_ms": 1795640399999,
     "deadline_ms": 1796245199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "sl_hit",
+    "resolved_at_ms": 1795895999999,
+    "hit_price": 0.01185,
     "created_ms": 1795641488938,
     "filtered": true,
     "whatsapp_status": "sent"
