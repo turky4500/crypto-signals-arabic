@@ -1,22 +1,5 @@
 [
   {
-    "signature": "SNXXBUSDT|ichimoku|1795824000000",
-    "symbol": "SNXXBUSDT",
-    "indicator": "ichimoku",
-    "entry": "1.91",
-    "sl": "1.81",
-    "tp": "1.98",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795824000000,
-    "signal_close_ms": 1795827599999,
-    "deadline_ms": 1796432399999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1795924799999,
-    "hit_price": 1.98,
-    "created_ms": 1795827966382,
-    "source": "simulation"
-  },
-  {
     "signature": "SNXXBUSDT|adx|1795824000000",
     "symbol": "SNXXBUSDT",
     "indicator": "adx",
@@ -63386,9 +63369,9 @@
     "signal_open_ms": 1795910400000,
     "signal_close_ms": 1795913999999,
     "deadline_ms": 1796518799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795947857032,
+    "hit_price": 0.202,
     "created_ms": 1795914263296,
     "source": "simulation"
   },
@@ -73569,9 +73552,9 @@
     "signal_open_ms": 1795924800000,
     "signal_close_ms": 1795928399999,
     "deadline_ms": 1796533199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795947857032,
+    "hit_price": 0.306,
     "created_ms": 1795928739122,
     "source": "simulation"
   },
@@ -82426,9 +82409,9 @@
     "signal_open_ms": 1795939200000,
     "signal_close_ms": 1795942799999,
     "deadline_ms": 1796547599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795947857032,
+    "hit_price": 0.308,
     "created_ms": 1795943143773,
     "source": "simulation"
   },
@@ -84296,9 +84279,9 @@
     "signal_open_ms": 1795942800000,
     "signal_close_ms": 1795946399999,
     "deadline_ms": 1796551199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1795947857032,
+    "hit_price": 0.305,
     "created_ms": 1795946734513,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1795946767107,
+    "source": "simulation"
+  },
+  {
+    "signature": "ASRUSDT|bollinger|1795942800000",
+    "symbol": "ASRUSDT",
+    "indicator": "bollinger",
+    "entry": "0.637",
+    "sl": "0.632",
+    "tp": "0.640",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1795942800000,
+    "signal_close_ms": 1795946399999,
+    "deadline_ms": 1796551199999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1795947867259,
     "source": "simulation"
   }
 ]
