@@ -1,33 +1,33 @@
 {
   "monitored_symbols": 442,
-  "signals_today": 10,
-  "supertrend_today": 3,
+  "signals_today": 11,
+  "supertrend_today": 4,
   "ai_today": 7,
   "strong_today": 0,
   "bollinger_today": 0,
   "last_signal": {
-    "symbol": "JTOUSDT",
-    "indicator": "ai",
+    "symbol": "FFUSDT",
+    "indicator": "supertrend",
     "signal_type": "BUY",
-    "candle_open_ms": 1796061600000,
-    "candle_close_ms": 1796065199999,
-    "signal_price": 0.2284,
-    "entry": "0.2284",
-    "sl": "0.2225",
-    "tp": "0.2328",
+    "candle_open_ms": 1796065200000,
+    "candle_close_ms": 1796068799999,
+    "signal_price": 0.09094,
+    "entry": "0.09094",
+    "sl": "0.08135",
+    "tp": "0.09813",
     "rr_ratio": 0.75,
-    "confidence": 1.0,
-    "ema_trend": "bullish",
-    "volume_ok": true,
-    "time_text": "9:59 مساءً",
-    "created_at_ms": 1796065603737,
+    "confidence": 0.7878,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "10:59 مساءً",
+    "created_at_ms": 1796069181011,
     "whatsapp_status": "sent",
-    "whatsapp_sent_at": 1796065603737,
+    "whatsapp_sent_at": 1796069181011,
     "filter_rejected": false,
     "filter_info": {
-      "h4_ret5": -0.8,
+      "h4_ret5": -0.99,
       "h4_ret5_min": null,
-      "h1_rsi": 55.0,
+      "h1_rsi": 50.4,
       "h1_rsi_max": 55.0,
       "d1_above_ema50": false,
       "h4_in_uptrend": false,
@@ -41,26 +41,26 @@
         "passed": true,
         "reason": null,
         "checks": {
-          "indicator": "ai",
-          "confidence": 1.0,
-          "risk_pct": 2.583
+          "indicator": "supertrend",
+          "confidence": 0.7878,
+          "risk_pct": 10.545
         }
       }
     },
-    "signature": "JTOUSDT|ai|BUY|1796061600000"
+    "signature": "FFUSDT|supertrend|BUY|1796065200000"
   },
-  "last_check": 1796068751465,
+  "last_check": 1796069050829,
   "data_date": "2026-11-30",
   "filter_meta": {
     "enabled": true,
     "activated_ms": 1789124605224,
     "filtered_stats": {
-      "total": 570,
+      "total": 571,
       "tp_hit": 320,
-      "sl_hit": 180,
-      "pending": 66,
+      "sl_hit": 183,
+      "pending": 64,
       "expired": 4,
-      "win_rate": 64.0,
+      "win_rate": 63.6,
       "activated_ms": 1789124605224
     }
   },
@@ -68,78 +68,78 @@
     "enabled": true,
     "stats": {
       "ichimoku": {
-        "total": 728,
-        "tp_hit": 365,
-        "sl_hit": 106,
-        "pending": 257,
+        "total": 743,
+        "tp_hit": 343,
+        "sl_hit": 102,
+        "pending": 298,
         "expired": 0,
-        "win_rate": 77.5
+        "win_rate": 77.1
       },
       "awesome": {
-        "total": 174,
+        "total": 177,
         "tp_hit": 59,
-        "sl_hit": 29,
-        "pending": 86,
+        "sl_hit": 37,
+        "pending": 81,
         "expired": 0,
-        "win_rate": 67.0
+        "win_rate": 61.5
       },
       "macd": {
-        "total": 289,
-        "tp_hit": 64,
-        "sl_hit": 31,
-        "pending": 194,
+        "total": 284,
+        "tp_hit": 61,
+        "sl_hit": 44,
+        "pending": 179,
         "expired": 0,
-        "win_rate": 67.4
+        "win_rate": 58.1
       },
       "bollinger": {
-        "total": 154,
-        "tp_hit": 20,
-        "sl_hit": 11,
-        "pending": 123,
+        "total": 161,
+        "tp_hit": 21,
+        "sl_hit": 14,
+        "pending": 126,
         "expired": 0,
-        "win_rate": 64.5
+        "win_rate": 60.0
       },
       "rsi50": {
-        "total": 645,
-        "tp_hit": 92,
-        "sl_hit": 54,
-        "pending": 499,
+        "total": 633,
+        "tp_hit": 84,
+        "sl_hit": 94,
+        "pending": 455,
         "expired": 0,
-        "win_rate": 63.0
+        "win_rate": 47.2
       },
       "adx": {
-        "total": 3010,
-        "tp_hit": 1169,
-        "sl_hit": 416,
-        "pending": 1425,
+        "total": 3002,
+        "tp_hit": 1084,
+        "sl_hit": 522,
+        "pending": 1396,
         "expired": 0,
-        "win_rate": 73.8
+        "win_rate": 67.5
       }
     }
   },
   "candidate_study": {
     "enabled": true,
-    "added_this_run": 0,
+    "added_this_run": 8,
     "total": 5000,
     "no_filter": {
       "total": 5000,
-      "resolved": 4516,
-      "pending": 462,
+      "resolved": 4531,
+      "pending": 447,
       "expired": 22,
-      "tp_hit": 2989,
-      "sl_hit": 1527,
-      "win_rate": 0.6619,
-      "ev_per_trade": 0.1583
+      "tp_hit": 2986,
+      "sl_hit": 1545,
+      "win_rate": 0.659,
+      "ev_per_trade": 0.1533
     },
     "with_filter": {
-      "total": 343,
-      "resolved": 276,
-      "pending": 66,
+      "total": 344,
+      "resolved": 279,
+      "pending": 64,
       "expired": 1,
       "tp_hit": 216,
-      "sl_hit": 60,
-      "win_rate": 0.7826,
-      "ev_per_trade": 0.3695
+      "sl_hit": 63,
+      "win_rate": 0.7742,
+      "ev_per_trade": 0.3548
     },
     "with_consensus_ge3": {
       "total": 194,
@@ -152,55 +152,55 @@
       "ev_per_trade": 0.2003
     },
     "blocked": {
-      "total": 4657,
-      "resolved": 4240,
-      "pending": 396,
+      "total": 4656,
+      "resolved": 4252,
+      "pending": 383,
       "expired": 21,
-      "tp_hit": 2773,
-      "sl_hit": 1467,
-      "win_rate": 0.654,
-      "ev_per_trade": 0.1445
+      "tp_hit": 2770,
+      "sl_hit": 1482,
+      "win_rate": 0.6515,
+      "ev_per_trade": 0.1401
     },
     "by_reason": {
       "filter": {
         "total": 1612,
-        "resolved": 1413,
-        "pending": 181,
+        "resolved": 1424,
+        "pending": 170,
         "expired": 18,
         "tp_hit": 1012,
-        "sl_hit": 401,
-        "win_rate": 0.7162,
-        "ev_per_trade": 0.2533
+        "sl_hit": 412,
+        "win_rate": 0.7107,
+        "ev_per_trade": 0.2437
       },
       "filter_ok": {
-        "total": 343,
-        "resolved": 276,
-        "pending": 66,
+        "total": 344,
+        "resolved": 279,
+        "pending": 64,
         "expired": 1,
         "tp_hit": 216,
-        "sl_hit": 60,
-        "win_rate": 0.7826,
-        "ev_per_trade": 0.3695
+        "sl_hit": 63,
+        "win_rate": 0.7742,
+        "ev_per_trade": 0.3548
       },
       "low_confidence": {
-        "total": 3002,
+        "total": 3001,
         "resolved": 2791,
-        "pending": 208,
+        "pending": 207,
         "expired": 3,
-        "tp_hit": 1737,
-        "sl_hit": 1054,
-        "win_rate": 0.6224,
-        "ev_per_trade": 0.0892
+        "tp_hit": 1734,
+        "sl_hit": 1057,
+        "win_rate": 0.6213,
+        "ev_per_trade": 0.0873
       },
       "open_position": {
         "total": 11,
-        "resolved": 8,
-        "pending": 3,
+        "resolved": 9,
+        "pending": 2,
         "expired": 0,
         "tp_hit": 5,
-        "sl_hit": 3,
-        "win_rate": 0.625,
-        "ev_per_trade": 0.0938
+        "sl_hit": 4,
+        "win_rate": 0.5556,
+        "ev_per_trade": -0.0277
       },
       "supertrend_confidence_cap": {
         "total": 30,
