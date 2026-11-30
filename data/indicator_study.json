@@ -1,22 +1,5 @@
 [
   {
-    "signature": "SENTUSDT|ichimoku|1795935600000",
-    "symbol": "SENTUSDT",
-    "indicator": "ichimoku",
-    "entry": "0.02596",
-    "sl": "0.02458",
-    "tp": "0.02699",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795935600000,
-    "signal_close_ms": 1795939199999,
-    "deadline_ms": 1796543999999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1795949999999,
-    "hit_price": 0.02449,
-    "created_ms": 1795939548273,
-    "source": "simulation"
-  },
-  {
     "signature": "SENTUSDT|adx|1795935600000",
     "symbol": "SENTUSDT",
     "indicator": "adx",
@@ -38277,9 +38260,9 @@
     "signal_open_ms": 1795968000000,
     "signal_close_ms": 1795971599999,
     "deadline_ms": 1796576399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796003059252,
+    "hit_price": 0.03394,
     "created_ms": 1795971939966,
     "source": "simulation"
   },
@@ -64848,9 +64831,9 @@
     "signal_open_ms": 1795982400000,
     "signal_close_ms": 1795985999999,
     "deadline_ms": 1796590799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796003059252,
+    "hit_price": 0.0981,
     "created_ms": 1795986318078,
     "source": "simulation"
   },
@@ -70985,9 +70968,9 @@
     "signal_open_ms": 1795986000000,
     "signal_close_ms": 1795989599999,
     "deadline_ms": 1796594399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796003059252,
+    "hit_price": 0.05319,
     "created_ms": 1795989978113,
     "source": "simulation"
   },
@@ -84381,9 +84364,9 @@
     "signal_open_ms": 1795996800000,
     "signal_close_ms": 1796000399999,
     "deadline_ms": 1796605199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796003059252,
+    "hit_price": 1.0009,
     "created_ms": 1796000768792,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796002190417,
+    "source": "simulation"
+  },
+  {
+    "signature": "TUSDUSDT|adx|1795996800000",
+    "symbol": "TUSDUSDT",
+    "indicator": "adx",
+    "entry": "0.9997",
+    "sl": "0.9994",
+    "tp": "0.9999",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1795996800000,
+    "signal_close_ms": 1796000399999,
+    "deadline_ms": 1796605199999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796003186173,
     "source": "simulation"
   }
 ]
