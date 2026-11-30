@@ -9274,9 +9274,9 @@
     "signal_open_ms": 1795957200000,
     "signal_close_ms": 1795960799999,
     "deadline_ms": 1796565599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796039999999,
+    "hit_price": 0.00433,
     "created_ms": 1795961262679,
     "filtered": true,
     "whatsapp_status": "sent"
@@ -10719,7 +10719,10 @@
     "hit_price": null,
     "created_ms": 1796022392897,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796040258519,
+    "sl_touch_low": 730.91,
+    "sl_touch_notified": true
   },
   {
     "signature": "C98USDT|ai|BUY|1796025600000",
@@ -10790,6 +10793,24 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796036824005,
+    "filtered": true,
+    "whatsapp_status": "sent"
+  },
+  {
+    "signature": "RLUSDUSDT|supertrend|BUY|1796036400000",
+    "symbol": "RLUSDUSDT",
+    "indicator": "supertrend",
+    "entry": "1.0012",
+    "sl": "1.0007",
+    "tp": "1.0015",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796036400000,
+    "signal_close_ms": 1796039999999,
+    "deadline_ms": 1796644799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796040923304,
     "filtered": true,
     "whatsapp_status": "sent"
   }
