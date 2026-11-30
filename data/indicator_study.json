@@ -1,22 +1,5 @@
 [
   {
-    "signature": "AMDBUSDT|ichimoku|1795996800000",
-    "symbol": "AMDBUSDT",
-    "indicator": "ichimoku",
-    "entry": "431.26",
-    "sl": "422.77",
-    "tp": "437.62",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795996800000,
-    "signal_close_ms": 1796000399999,
-    "deadline_ms": 1796605199999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796000957864,
-    "hit_price": 437.62,
-    "created_ms": 1796000668068,
-    "source": "simulation"
-  },
-  {
     "signature": "AMDBUSDT|adx|1795996800000",
     "symbol": "AMDBUSDT",
     "indicator": "adx",
@@ -79825,9 +79808,9 @@
     "signal_open_ms": 1796054400000,
     "signal_close_ms": 1796057999999,
     "deadline_ms": 1796662799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796063359801,
+    "hit_price": 0.9996,
     "created_ms": 1796058395349,
     "source": "simulation"
   },
@@ -84585,9 +84568,9 @@
     "signal_open_ms": 1796058000000,
     "signal_close_ms": 1796061599999,
     "deadline_ms": 1796666399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796063359801,
+    "hit_price": 0.9996,
     "created_ms": 1796061760761,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796061775848,
+    "source": "simulation"
+  },
+  {
+    "signature": "PDDBUSDT|bollinger|1796058000000",
+    "symbol": "PDDBUSDT",
+    "indicator": "bollinger",
+    "entry": "87.77",
+    "sl": "86.53",
+    "tp": "88.70",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796058000000,
+    "signal_close_ms": 1796061599999,
+    "deadline_ms": 1796666399999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796063459227,
     "source": "simulation"
   }
 ]
