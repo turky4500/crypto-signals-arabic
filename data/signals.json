@@ -46715,5 +46715,93 @@
       }
     },
     "signature": "ZENUSDT|ai|BUY|1796011200000"
+  },
+  {
+    "symbol": "ACHUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796018400000,
+    "candle_close_ms": 1796021999999,
+    "signal_price": 0.00358,
+    "entry": "0.00358",
+    "sl": "0.00349",
+    "tp": "0.00364",
+    "rr_ratio": 0.75,
+    "confidence": 0.7359,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "9:59 صباحًا",
+    "created_at_ms": 1796022391124,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796022391124,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": 2.29,
+      "h4_ret5_min": null,
+      "h1_rsi": 52.4,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.7359,
+          "risk_pct": 2.514
+        }
+      }
+    },
+    "signature": "ACHUSDT|supertrend|BUY|1796018400000"
+  },
+  {
+    "symbol": "SPYBUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796018400000,
+    "candle_close_ms": 1796021999999,
+    "signal_price": 735.04,
+    "entry": "735.04",
+    "sl": "731.06",
+    "tp": "738.02",
+    "rr_ratio": 0.75,
+    "confidence": 0.7854,
+    "ema_trend": "bullish",
+    "volume_ok": false,
+    "time_text": "9:59 صباحًا",
+    "created_at_ms": 1796022392897,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796022392897,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": 0.4,
+      "h4_ret5_min": null,
+      "h1_rsi": 53.3,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": true,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.7854,
+          "risk_pct": 0.541
+        }
+      }
+    },
+    "signature": "SPYBUSDT|supertrend|BUY|1796018400000"
   }
 ]
