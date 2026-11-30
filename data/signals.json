@@ -47023,5 +47023,49 @@
       }
     },
     "signature": "RLUSDUSDT|supertrend|BUY|1796036400000"
+  },
+  {
+    "symbol": "NOMUSDT",
+    "indicator": "ai",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796058000000,
+    "candle_close_ms": 1796061599999,
+    "signal_price": 0.001174,
+    "entry": "0.001174",
+    "sl": "0.001141",
+    "tp": "0.001198",
+    "rr_ratio": 0.75,
+    "confidence": 0.702,
+    "ema_trend": "bullish",
+    "volume_ok": true,
+    "time_text": "8:59 مساءً",
+    "created_at_ms": 1796061776375,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796061776375,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -0.17,
+      "h4_ret5_min": null,
+      "h1_rsi": 45.1,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "ai",
+          "confidence": 0.702,
+          "risk_pct": 2.811
+        }
+      }
+    },
+    "signature": "NOMUSDT|ai|BUY|1796058000000"
   }
 ]
