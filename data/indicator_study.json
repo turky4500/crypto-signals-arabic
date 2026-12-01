@@ -1,22 +1,5 @@
 [
   {
-    "signature": "HOTUSDT|ichimoku|1796122800000",
-    "symbol": "HOTUSDT",
-    "indicator": "ichimoku",
-    "entry": "0.000329",
-    "sl": "0.000323",
-    "tp": "0.000333",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796122800000,
-    "signal_close_ms": 1796126399999,
-    "deadline_ms": 1796731199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
-    "created_ms": 1796126716703,
-    "source": "simulation"
-  },
-  {
     "signature": "HOTUSDT|adx|1796122800000",
     "symbol": "HOTUSDT",
     "indicator": "adx",
@@ -9122,9 +9105,9 @@
     "signal_open_ms": 1796126400000,
     "signal_close_ms": 1796129999999,
     "deadline_ms": 1796734799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796159360786,
+    "hit_price": 0.291,
     "created_ms": 1796130321363,
     "source": "simulation"
   },
@@ -60088,9 +60071,9 @@
     "signal_open_ms": 1796144400000,
     "signal_close_ms": 1796147999999,
     "deadline_ms": 1796752799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796159360786,
+    "hit_price": 0.285,
     "created_ms": 1796149576325,
     "source": "simulation"
   },
@@ -72022,9 +72005,9 @@
     "signal_open_ms": 1796151600000,
     "signal_close_ms": 1796155199999,
     "deadline_ms": 1796759999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796159360786,
+    "hit_price": 0.288,
     "created_ms": 1796155516422,
     "source": "simulation"
   },
@@ -78363,9 +78346,9 @@
     "signal_open_ms": 1796155200000,
     "signal_close_ms": 1796158799999,
     "deadline_ms": 1796763599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796159360786,
+    "hit_price": 0.9995,
     "created_ms": 1796159082590,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796159183614,
+    "source": "simulation"
+  },
+  {
+    "signature": "MDBBUSDT|adx|1796155200000",
+    "symbol": "MDBBUSDT",
+    "indicator": "adx",
+    "entry": "337.04",
+    "sl": "329.92",
+    "tp": "342.38",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796155200000,
+    "signal_close_ms": 1796158799999,
+    "deadline_ms": 1796763599999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796159441884,
     "source": "simulation"
   }
 ]
