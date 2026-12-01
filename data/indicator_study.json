@@ -1,22 +1,5 @@
 [
   {
-    "signature": "AXTIBUSDT|adx|1796126400000",
-    "symbol": "AXTIBUSDT",
-    "indicator": "adx",
-    "entry": "40.00",
-    "sl": "39.04",
-    "tp": "40.72",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796126400000,
-    "signal_close_ms": 1796129999999,
-    "deadline_ms": 1796734799999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796154859559,
-    "hit_price": 40.72,
-    "created_ms": 1796130282369,
-    "source": "simulation"
-  },
-  {
     "signature": "BABYUSDT|adx|1796126400000",
     "symbol": "BABYUSDT",
     "indicator": "adx",
@@ -79519,9 +79502,9 @@
     "signal_open_ms": 1796158800000,
     "signal_close_ms": 1796162399999,
     "deadline_ms": 1796767199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796162960903,
+    "hit_price": 0.9995,
     "created_ms": 1796162683600,
     "source": "simulation"
   },
@@ -80998,9 +80981,9 @@
     "signal_open_ms": 1796158800000,
     "signal_close_ms": 1796162399999,
     "deadline_ms": 1796767199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796162960903,
+    "hit_price": 0.0029,
     "created_ms": 1796162719723,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796162808399,
+    "source": "simulation"
+  },
+  {
+    "signature": "TNSRUSDT|ichimoku|1796158800000",
+    "symbol": "TNSRUSDT",
+    "indicator": "ichimoku",
+    "entry": "0.0188",
+    "sl": "0.0186",
+    "tp": "0.0189",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796158800000,
+    "signal_close_ms": 1796162399999,
+    "deadline_ms": 1796767199999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796163085611,
     "source": "simulation"
   }
 ]
