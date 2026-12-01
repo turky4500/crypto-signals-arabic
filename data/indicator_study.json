@@ -1,22 +1,5 @@
 [
   {
-    "signature": "BANKUSDT|adx|1796126400000",
-    "symbol": "BANKUSDT",
-    "indicator": "adx",
-    "entry": "0.0151",
-    "sl": "0.0149",
-    "tp": "0.0152",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796126400000,
-    "signal_close_ms": 1796129999999,
-    "deadline_ms": 1796734799999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796130861921,
-    "hit_price": 0.0152,
-    "created_ms": 1796130283946,
-    "source": "simulation"
-  },
-  {
     "signature": "BATUSDT|ichimoku|1796126400000",
     "symbol": "BATUSDT",
     "indicator": "ichimoku",
@@ -83922,9 +83905,9 @@
     "signal_open_ms": 1796158800000,
     "signal_close_ms": 1796162399999,
     "deadline_ms": 1796767199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796164765950,
+    "hit_price": 0.00902,
     "created_ms": 1796162785301,
     "source": "simulation"
   },
@@ -83939,9 +83922,9 @@
     "signal_open_ms": 1796158800000,
     "signal_close_ms": 1796162399999,
     "deadline_ms": 1796767199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796164765950,
+    "hit_price": 0.00902,
     "created_ms": 1796162785302,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796164237951,
+    "source": "simulation"
+  },
+  {
+    "signature": "FLNCBUSDT|adx|1796158800000",
+    "symbol": "FLNCBUSDT",
+    "indicator": "adx",
+    "entry": "5.84",
+    "sl": "5.68",
+    "tp": "5.96",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796158800000,
+    "signal_close_ms": 1796162399999,
+    "deadline_ms": 1796767199999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796164816019,
     "source": "simulation"
   }
 ]
