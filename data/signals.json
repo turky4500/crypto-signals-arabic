@@ -47683,5 +47683,49 @@
       }
     },
     "signature": "SYRUPUSDT|supertrend|BUY|1796090400000"
+  },
+  {
+    "symbol": "TRXUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796122800000,
+    "candle_close_ms": 1796126399999,
+    "signal_price": 0.2916,
+    "entry": "0.2916",
+    "sl": "0.2866",
+    "tp": "0.2953",
+    "rr_ratio": 0.75,
+    "confidence": 0.7551,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "2:59 مساءً",
+    "created_at_ms": 1796126796762,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796126796762,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -1.55,
+      "h4_ret5_min": null,
+      "h1_rsi": 42.4,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.7551,
+          "risk_pct": 1.715
+        }
+      }
+    },
+    "signature": "TRXUSDT|supertrend|BUY|1796122800000"
   }
 ]
