@@ -1,22 +1,5 @@
 [
   {
-    "signature": "ADXUSDT|ichimoku|1796130000000",
-    "symbol": "ADXUSDT",
-    "indicator": "ichimoku",
-    "entry": "0.0417",
-    "sl": "0.0405",
-    "tp": "0.0426",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796130000000,
-    "signal_close_ms": 1796133599999,
-    "deadline_ms": 1796738399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
-    "created_ms": 1796133865335,
-    "source": "simulation"
-  },
-  {
     "signature": "ADXUSDT|adx|1796130000000",
     "symbol": "ADXUSDT",
     "indicator": "adx",
@@ -77768,9 +77751,9 @@
     "signal_open_ms": 1796162400000,
     "signal_close_ms": 1796165999999,
     "deadline_ms": 1796770799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796170164336,
+    "hit_price": 0.992,
     "created_ms": 1796166317576,
     "source": "simulation"
   },
@@ -81134,9 +81117,9 @@
     "signal_open_ms": 1796166000000,
     "signal_close_ms": 1796169599999,
     "deadline_ms": 1796774399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796170164336,
+    "hit_price": 0.9995,
     "created_ms": 1796169892160,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796170007296,
+    "source": "simulation"
+  },
+  {
+    "signature": "TNSRUSDT|bollinger|1796166000000",
+    "symbol": "TNSRUSDT",
+    "indicator": "bollinger",
+    "entry": "0.0186",
+    "sl": "0.0182",
+    "tp": "0.0189",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796166000000,
+    "signal_close_ms": 1796169599999,
+    "deadline_ms": 1796774399999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796170275541,
     "source": "simulation"
   }
 ]
