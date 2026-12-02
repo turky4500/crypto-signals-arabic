@@ -1,22 +1,5 @@
 [
   {
-    "signature": "XTZUSDT|awesome|1796137200000",
-    "symbol": "XTZUSDT",
-    "indicator": "awesome",
-    "entry": "0.2290",
-    "sl": "0.2232",
-    "tp": "0.2333",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796137200000,
-    "signal_close_ms": 1796140799999,
-    "deadline_ms": 1796745599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
-    "created_ms": 1796141210768,
-    "source": "simulation"
-  },
-  {
     "signature": "XTZUSDT|adx|1796137200000",
     "symbol": "XTZUSDT",
     "indicator": "adx",
@@ -79638,9 +79621,9 @@
     "signal_open_ms": 1796187600000,
     "signal_close_ms": 1796191199999,
     "deadline_ms": 1796795999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796196258175,
+    "hit_price": 1.0884,
     "created_ms": 1796191507443,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796195188059,
+    "source": "simulation"
+  },
+  {
+    "signature": "SOLVUSDT|adx|1796191200000",
+    "symbol": "SOLVUSDT",
+    "indicator": "adx",
+    "entry": "0.004022",
+    "sl": "0.003966",
+    "tp": "0.004064",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796191200000,
+    "signal_close_ms": 1796194799999,
+    "deadline_ms": 1796799599999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796196378874,
     "source": "simulation"
   }
 ]
