@@ -48079,5 +48079,49 @@
       }
     },
     "signature": "SPELLUSDT|supertrend|BUY|1796205600000"
+  },
+  {
+    "symbol": "1000SATSUSDT",
+    "indicator": "ai",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796209200000,
+    "candle_close_ms": 1796212799999,
+    "signal_price": 7.35e-06,
+    "entry": "0.00000735",
+    "sl": "0.00000711",
+    "tp": "0.00000753",
+    "rr_ratio": 0.75,
+    "confidence": 0.7822,
+    "ema_trend": "bullish",
+    "volume_ok": true,
+    "time_text": "2:59 مساءً",
+    "created_at_ms": 1796213198680,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796213198680,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -0.94,
+      "h4_ret5_min": null,
+      "h1_rsi": 54.0,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": true,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "ai",
+          "confidence": 0.7822,
+          "risk_pct": 3.265
+        }
+      }
+    },
+    "signature": "1000SATSUSDT|ai|BUY|1796209200000"
   }
 ]
