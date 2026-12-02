@@ -48255,5 +48255,49 @@
       }
     },
     "signature": "SANDUSDT|ai|BUY|1796230800000"
+  },
+  {
+    "symbol": "EDUUSDT",
+    "indicator": "supertrend",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796248800000,
+    "candle_close_ms": 1796252399999,
+    "signal_price": 0.0427,
+    "entry": "0.0427",
+    "sl": "0.0410",
+    "tp": "0.0439",
+    "rr_ratio": 0.75,
+    "confidence": 0.6684,
+    "ema_trend": "bearish",
+    "volume_ok": false,
+    "time_text": "1:59 صباحًا",
+    "created_at_ms": 1796252844734,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796252844734,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": -1.87,
+      "h4_ret5_min": null,
+      "h1_rsi": 50.0,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": false,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "supertrend",
+          "confidence": 0.6684,
+          "risk_pct": 3.981
+        }
+      }
+    },
+    "signature": "EDUUSDT|supertrend|BUY|1796248800000"
   }
 ]
