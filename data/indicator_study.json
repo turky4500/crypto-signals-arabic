@@ -1,22 +1,5 @@
 [
   {
-    "signature": "LISTAUSDT|adx|1796184000000",
-    "symbol": "LISTAUSDT",
-    "indicator": "adx",
-    "entry": "0.0916",
-    "sl": "0.0870",
-    "tp": "0.0950",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796184000000,
-    "signal_close_ms": 1796187599999,
-    "deadline_ms": 1796792399999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1796230799999,
-    "hit_price": 0.0864,
-    "created_ms": 1796187929334,
-    "source": "simulation"
-  },
-  {
     "signature": "LQTYUSDT|ichimoku|1796184000000",
     "symbol": "LQTYUSDT",
     "indicator": "ichimoku",
@@ -82851,9 +82834,9 @@
     "signal_open_ms": 1796252400000,
     "signal_close_ms": 1796255999999,
     "deadline_ms": 1796860799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796256560045,
+    "hit_price": 0.9999,
     "created_ms": 1796256282411,
     "source": "simulation"
   },
@@ -84432,9 +84415,9 @@
     "signal_open_ms": 1796252400000,
     "signal_close_ms": 1796255999999,
     "deadline_ms": 1796860799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796256560045,
+    "hit_price": 1.0,
     "created_ms": 1796256358756,
     "source": "simulation"
   },
@@ -84823,9 +84806,9 @@
     "signal_open_ms": 1796252400000,
     "signal_close_ms": 1796255999999,
     "deadline_ms": 1796860799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796256560045,
+    "hit_price": 1.0009,
     "created_ms": 1796256380311,
     "source": "simulation"
   },
@@ -84891,9 +84874,9 @@
     "signal_open_ms": 1796252400000,
     "signal_close_ms": 1796255999999,
     "deadline_ms": 1796860799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796256560045,
+    "hit_price": 1.001,
     "created_ms": 1796256387842,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796256391999,
+    "source": "simulation"
+  },
+  {
+    "signature": "CHRUSDT|ichimoku|1796252400000",
+    "symbol": "CHRUSDT",
+    "indicator": "ichimoku",
+    "entry": "0.01331",
+    "sl": "0.01297",
+    "tp": "0.01356",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796252400000,
+    "signal_close_ms": 1796255999999,
+    "deadline_ms": 1796860799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796256593910,
     "source": "simulation"
   }
 ]
