@@ -1,15 +1,5 @@
 [
   {
-    "ts": 1795633459043,
-    "symbol": "YBUSDT",
-    "indicator": "supertrend",
-    "message": "🚨 إشارة شراء جديدة\n🪙 العملة: YBUSDT\n📊 الفريم: 1H\n🟢 الإشارة: BUY / LONG\n💰 سعر رصد الإشارة: 0.0546\n🎯 سعر الدخول: 0.0546\n🛑 وقف الخسارة: 0.0522\n🎯 الهدف: 0.0564\n📈 R:R: 1:0.75\n🕐 وقت الإشارة: 9:59 مساءً\n─────────────\nالحكم الشرعي: ℹ️ لا يوجد حكم",
-    "ok": false,
-    "error": "HTTP 429: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 23\",\"parameters\":{\"retry_after\":23}}",
-    "attempts": 3,
-    "channel": "telegram"
-  },
-  {
     "ts": 1795633515554,
     "kind": "resolution",
     "symbol": "AIXBTUSDT",
@@ -5587,6 +5577,18 @@
     "indicator": "supertrend",
     "status": "pending",
     "message": "⚠️ تنبيه: لمسة سعر الوقف\n🪙 العملة: TRXUSDT\nوصلت العملة إلى سعر الوقف (0.2866) داخل شمعة 1H\nلكنها لم تُغلق تحته — ولا تُعتبر خسارة حتى الإغلاق تحت سعر الوقف\n📊 السعر الحالي: 0.2869\n🎯 سعر الدخول: 0.2916\n🛑 سعر الوقف: 0.2866\n🎯 الهدف: 0.2953\n🕐 وقت اللمسة: 1:59 مساءً",
+    "ok": true,
+    "error": null,
+    "attempts": 1,
+    "channel": "telegram"
+  },
+  {
+    "ts": 1796299451594,
+    "kind": "resolution",
+    "symbol": "TRXUSDT",
+    "indicator": "supertrend",
+    "status": "sl_hit",
+    "message": "❌ ضرب الوقف — التوصية خسرت\n🪙 العملة: TRXUSDT\n💰 سعر الدخول: 0.2916\n🛑 الوقف: ضُرب عند 0.2844\n📉 الخسارة: -1R (-2.47%)\n⏱ المدة: يومان\n🕐 وقت الإشارة: 2:59 مساءً",
     "ok": true,
     "error": null,
     "attempts": 1,
