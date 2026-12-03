@@ -1,22 +1,5 @@
 [
   {
-    "signature": "CKBUSDT|adx|1796220000000",
-    "symbol": "CKBUSDT",
-    "indicator": "adx",
-    "entry": "0.000821",
-    "sl": "0.000801",
-    "tp": "0.000836",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796220000000,
-    "signal_close_ms": 1796223599999,
-    "deadline_ms": 1796828399999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1796255999999,
-    "hit_price": 0.000799,
-    "created_ms": 1796223904911,
-    "source": "simulation"
-  },
-  {
     "signature": "COHRBUSDT|macd|1796220000000",
     "symbol": "COHRBUSDT",
     "indicator": "macd",
@@ -84636,9 +84619,9 @@
     "signal_open_ms": 1796288400000,
     "signal_close_ms": 1796291999999,
     "deadline_ms": 1796896799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796294660631,
+    "hit_price": 92.35,
     "created_ms": 1796292370334,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796293874606,
+    "source": "simulation"
+  },
+  {
+    "signature": "USDSUSDT|adx|1796288400000",
+    "symbol": "USDSUSDT",
+    "indicator": "adx",
+    "entry": "1.0016",
+    "sl": "1.0012",
+    "tp": "1.0019",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796288400000,
+    "signal_close_ms": 1796291999999,
+    "deadline_ms": 1796896799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796294791162,
     "source": "simulation"
   }
 ]

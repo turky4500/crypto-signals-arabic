@@ -1,25 +1,5 @@
 [
   {
-    "signature": "FTTUSDT|bollinger|BUY|1795478400000",
-    "symbol": "FTTUSDT",
-    "indicator": "bollinger",
-    "entry": "0.1799",
-    "sl": "0.1742",
-    "tp": "0.1841",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795478400000,
-    "signal_close_ms": 1795481999999,
-    "deadline_ms": 1796086799999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1795492799999,
-    "hit_price": 0.1841,
-    "created_ms": 1795482312282,
-    "consensus": 1,
-    "verdict": "blocked",
-    "reason": "low_confidence",
-    "source": "candidate"
-  },
-  {
     "signature": "SAHARAUSDT|supertrend|BUY|1795478400000",
     "symbol": "SAHARAUSDT",
     "indicator": "supertrend",
@@ -100007,6 +99987,26 @@
     "consensus": 1,
     "verdict": "blocked",
     "reason": "low_confidence",
+    "source": "candidate"
+  },
+  {
+    "signature": "USDSUSDT|ai|BUY|1796288400000",
+    "symbol": "USDSUSDT",
+    "indicator": "ai",
+    "entry": "1.0016",
+    "sl": "1.0012",
+    "tp": "1.0019",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796288400000,
+    "signal_close_ms": 1796291999999,
+    "deadline_ms": 1796896799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796294791923,
+    "consensus": 1,
+    "verdict": "blocked",
+    "reason": "filter",
     "source": "candidate"
   }
 ]
