@@ -1,22 +1,5 @@
 [
   {
-    "signature": "PORTOUSDT|rsi50|1796212800000",
-    "symbol": "PORTOUSDT",
-    "indicator": "rsi50",
-    "entry": "0.316",
-    "sl": "0.309",
-    "tp": "0.321",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796212800000,
-    "signal_close_ms": 1796216399999,
-    "deadline_ms": 1796821199999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1796277599999,
-    "hit_price": 0.305,
-    "created_ms": 1796216756937,
-    "source": "simulation"
-  },
-  {
     "signature": "PORTOUSDT|adx|1796212800000",
     "symbol": "PORTOUSDT",
     "indicator": "adx",
@@ -18234,9 +18217,9 @@
     "signal_open_ms": 1796223600000,
     "signal_close_ms": 1796227199999,
     "deadline_ms": 1796831999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796282969745,
+    "hit_price": 1.0003,
     "created_ms": 1796227645851,
     "source": "simulation"
   },
@@ -25272,9 +25255,9 @@
     "signal_open_ms": 1796230800000,
     "signal_close_ms": 1796234399999,
     "deadline_ms": 1796839199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796282969745,
+    "hit_price": 0.19,
     "created_ms": 1796234556507,
     "source": "simulation"
   },
@@ -39212,9 +39195,9 @@
     "signal_open_ms": 1796241600000,
     "signal_close_ms": 1796245199999,
     "deadline_ms": 1796849999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796282969745,
+    "hit_price": 0.19,
     "created_ms": 1796245237570,
     "source": "simulation"
   },
@@ -84840,9 +84823,9 @@
     "signal_open_ms": 1796277600000,
     "signal_close_ms": 1796281199999,
     "deadline_ms": 1796885999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796282969745,
+    "hit_price": 1.0002,
     "created_ms": 1796281580216,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796282517927,
+    "source": "simulation"
+  },
+  {
+    "signature": "ARKUSDT|bollinger|1796277600000",
+    "symbol": "ARKUSDT",
+    "indicator": "bollinger",
+    "entry": "0.1162",
+    "sl": "0.1113",
+    "tp": "0.1198",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796277600000,
+    "signal_close_ms": 1796281199999,
+    "deadline_ms": 1796885999999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796282981189,
     "source": "simulation"
   }
 ]
