@@ -1,25 +1,5 @@
 [
   {
-    "signature": "BCHUSDT|bollinger|BUY|1795608000000",
-    "symbol": "BCHUSDT",
-    "indicator": "bollinger",
-    "entry": "194.6",
-    "sl": "190.5",
-    "tp": "197.6",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795608000000,
-    "signal_close_ms": 1795611599999,
-    "deadline_ms": 1796216399999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1795626567772,
-    "hit_price": 197.6,
-    "created_ms": 1795611881879,
-    "consensus": 1,
-    "verdict": "blocked",
-    "reason": "low_confidence",
-    "source": "candidate"
-  },
-  {
     "signature": "BEAMXUSDT|supertrend|BUY|1795608000000",
     "symbol": "BEAMXUSDT",
     "indicator": "supertrend",
@@ -100007,6 +99987,26 @@
     "consensus": 1,
     "verdict": "blocked",
     "reason": "low_confidence",
+    "source": "candidate"
+  },
+  {
+    "signature": "HIMSBUSDT|supertrend|BUY|1796328000000",
+    "symbol": "HIMSBUSDT",
+    "indicator": "supertrend",
+    "entry": "15.42",
+    "sl": "14.76",
+    "tp": "15.91",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796328000000,
+    "signal_close_ms": 1796331599999,
+    "deadline_ms": 1796936399999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796334021898,
+    "consensus": 3,
+    "verdict": "accepted",
+    "reason": "filter_ok",
     "source": "candidate"
   }
 ]
