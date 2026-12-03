@@ -1,15 +1,5 @@
 [
   {
-    "ts": 1795723576837,
-    "symbol": "ASTERUSDT",
-    "indicator": "ai",
-    "message": "🚨 إشارة شراء جديدة\n🪙 العملة: ASTERUSDT\n📊 الفريم: 1H\n🟢 الإشارة: BUY / LONG\n💰 سعر رصد الإشارة: 0.5038\n🎯 سعر الدخول: 0.5038\n🛑 وقف الخسارة: 0.4923\n🎯 الهدف: 0.5124\n📈 R:R: 1:0.75\n🕐 وقت الإشارة: 10:59 مساءً\n─────────────\nالحكم الشرعي: ⛔ غير مباح",
-    "ok": true,
-    "error": null,
-    "attempts": 1,
-    "channel": "telegram"
-  },
-  {
     "ts": 1795723578688,
     "symbol": "BARUSDT",
     "indicator": "ai",
@@ -5531,6 +5521,18 @@
     "message": "🚨 إشارة شراء جديدة\n🪙 العملة: 币安人生USDT\n📊 الفريم: 1H\n🟢 الإشارة: BUY / LONG\n💰 سعر رصد الإشارة: 0.4411\n🎯 سعر الدخول: 0.4411\n🛑 وقف الخسارة: 0.4088\n🎯 الهدف: 0.4653\n📈 R:R: 1:0.75\n🕐 وقت الإشارة: 6:59 مساءً\n─────────────\nالحكم الشرعي: ℹ️ لا يوجد حكم",
     "ok": false,
     "error": "HTTP 429: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 24\",\"parameters\":{\"retry_after\":24}}",
+    "attempts": 3,
+    "channel": "telegram"
+  },
+  {
+    "ts": 1796313864430,
+    "kind": "resolution",
+    "symbol": "SQQQBUSDT",
+    "indicator": "supertrend",
+    "status": "sl_hit",
+    "message": "❌ ضرب الوقف — التوصية خسرت\n🪙 العملة: SQQQBUSDT\n💰 سعر الدخول: 43.59\n🛑 الوقف: ضُرب عند 41.66\n📉 الخسارة: -1R (-4.43%)\n⏱ المدة: 16 ساعة\n🕐 وقت الإشارة: 2:59 صباحًا",
+    "ok": false,
+    "error": "HTTP 429: {\"ok\":false,\"error_code\":429,\"description\":\"Too Many Requests: retry after 11\",\"parameters\":{\"retry_after\":11}}",
     "attempts": 3,
     "channel": "telegram"
   }
