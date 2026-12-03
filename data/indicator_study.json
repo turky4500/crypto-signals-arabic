@@ -1,22 +1,5 @@
 [
   {
-    "signature": "1000SATSUSDT|awesome|1796220000000",
-    "symbol": "1000SATSUSDT",
-    "indicator": "awesome",
-    "entry": "0.00000750",
-    "sl": "0.00000728",
-    "tp": "0.00000766",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796220000000,
-    "signal_close_ms": 1796223599999,
-    "deadline_ms": 1796828399999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796251772931,
-    "hit_price": 7.66e-06,
-    "created_ms": 1796223873007,
-    "source": "simulation"
-  },
-  {
     "signature": "1000SATSUSDT|adx|1796220000000",
     "symbol": "1000SATSUSDT",
     "indicator": "adx",
@@ -82987,9 +82970,9 @@
     "signal_open_ms": 1796284800000,
     "signal_close_ms": 1796288399999,
     "deadline_ms": 1796893199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796291361599,
+    "hit_price": 3668.38,
     "created_ms": 1796288747626,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796291176154,
+    "source": "simulation"
+  },
+  {
+    "signature": "STRAXUSDT|bollinger|1796284800000",
+    "symbol": "STRAXUSDT",
+    "indicator": "bollinger",
+    "entry": "0.00686",
+    "sl": "0.00664",
+    "tp": "0.00702",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796284800000,
+    "signal_close_ms": 1796288399999,
+    "deadline_ms": 1796893199999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796291475399,
     "source": "simulation"
   }
 ]
