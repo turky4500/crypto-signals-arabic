@@ -1,25 +1,5 @@
 [
   {
-    "signature": "KAIAUSDT|bollinger|BUY|1795536000000",
-    "symbol": "KAIAUSDT",
-    "indicator": "bollinger",
-    "entry": "0.0277",
-    "sl": "0.0270",
-    "tp": "0.0282",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1795536000000,
-    "signal_close_ms": 1795539599999,
-    "deadline_ms": 1796144399999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1795546799999,
-    "hit_price": 0.0282,
-    "created_ms": 1795539934358,
-    "consensus": 1,
-    "verdict": "blocked",
-    "reason": "low_confidence",
-    "source": "candidate"
-  },
-  {
     "signature": "KORUBUSDT|bollinger|BUY|1795536000000",
     "symbol": "KORUBUSDT",
     "indicator": "bollinger",
@@ -100007,6 +99987,26 @@
     "consensus": 2,
     "verdict": "blocked",
     "reason": "filter",
+    "source": "candidate"
+  },
+  {
+    "signature": "DIAUSDT|bollinger|BUY|1796295600000",
+    "symbol": "DIAUSDT",
+    "indicator": "bollinger",
+    "entry": "0.1089",
+    "sl": "0.1055",
+    "tp": "0.1114",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796295600000,
+    "signal_close_ms": 1796299199999,
+    "deadline_ms": 1796903999999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796299802609,
+    "consensus": 1,
+    "verdict": "blocked",
+    "reason": "low_confidence",
     "source": "candidate"
   }
 ]
