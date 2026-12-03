@@ -1,13 +1,13 @@
 {
   "source": "btcacademy.online",
   "source_url": "https://btcacademy.online/عملات-رقمية-حلال-أم-حرام/",
-  "fetched_at": "2026-12-02",
-  "fetched_at_ms": 1796241152068,
+  "fetched_at": "2026-12-03",
+  "fetched_at_ms": 1796263589550,
   "methodology": "POST admin-ajax.php (action=crypto_halal_search) مع كوكي hc_js_gate=1؛ الحكم يُقرأ من صف الجدول مباشرة: حلال=0، حرام=1، مشبوهة/قيد المراجعة=2.",
-  "total": 848,
-  "halal": 478,
-  "haram": 338,
-  "doubtful": 32,
+  "total": 340,
+  "halal": 150,
+  "haram": 170,
+  "doubtful": 20,
   "note": "هذا الملف هو مصدر الحكم الأساسي للبوت (الأولوية على cryptohalal.cc).",
   "precedence": "halal_academy.json > halal_verdicts.json (cryptohalal.cc)"
 }
