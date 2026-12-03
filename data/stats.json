@@ -1,5 +1,5 @@
 {
-  "monitored_symbols": 489,
+  "monitored_symbols": 490,
   "signals_today": 4,
   "supertrend_today": 3,
   "ai_today": 1,
@@ -49,7 +49,7 @@
     },
     "signature": "KAVAUSDT|ai|BUY|1796277600000"
   },
-  "last_check": 1796300048370,
+  "last_check": 1796300349891,
   "data_date": "2026-12-03",
   "filter_meta": {
     "enabled": true,
@@ -57,10 +57,10 @@
     "filtered_stats": {
       "total": 598,
       "tp_hit": 390,
-      "sl_hit": 196,
-      "pending": 6,
+      "sl_hit": 197,
+      "pending": 5,
       "expired": 6,
-      "win_rate": 66.6,
+      "win_rate": 66.4,
       "activated_ms": 1789124605224
     }
   },
@@ -84,62 +84,62 @@
         "win_rate": 33.8
       },
       "macd": {
-        "total": 331,
-        "tp_hit": 62,
+        "total": 330,
+        "tp_hit": 61,
         "sl_hit": 204,
         "pending": 65,
         "expired": 0,
-        "win_rate": 23.3
+        "win_rate": 23.0
       },
       "bollinger": {
-        "total": 826,
+        "total": 827,
         "tp_hit": 51,
         "sl_hit": 362,
-        "pending": 413,
+        "pending": 414,
         "expired": 0,
         "win_rate": 12.3
       },
       "rsi50": {
         "total": 489,
-        "tp_hit": 73,
+        "tp_hit": 75,
         "sl_hit": 311,
-        "pending": 105,
+        "pending": 103,
         "expired": 0,
-        "win_rate": 19.0
+        "win_rate": 19.4
       },
       "adx": {
         "total": 2264,
-        "tp_hit": 713,
+        "tp_hit": 715,
         "sl_hit": 1033,
-        "pending": 518,
+        "pending": 516,
         "expired": 0,
-        "win_rate": 40.8
+        "win_rate": 40.9
       }
     }
   },
   "candidate_study": {
     "enabled": true,
-    "added_this_run": 4,
+    "added_this_run": 1,
     "total": 5000,
     "no_filter": {
       "total": 5000,
-      "resolved": 4475,
-      "pending": 503,
+      "resolved": 4476,
+      "pending": 502,
       "expired": 22,
       "tp_hit": 2739,
-      "sl_hit": 1736,
-      "win_rate": 0.6121,
-      "ev_per_trade": 0.0712
+      "sl_hit": 1737,
+      "win_rate": 0.6119,
+      "ev_per_trade": 0.0708
     },
     "with_filter": {
       "total": 248,
-      "resolved": 240,
-      "pending": 6,
+      "resolved": 241,
+      "pending": 5,
       "expired": 2,
       "tp_hit": 188,
-      "sl_hit": 52,
-      "win_rate": 0.7833,
-      "ev_per_trade": 0.3708
+      "sl_hit": 53,
+      "win_rate": 0.7801,
+      "ev_per_trade": 0.3652
     },
     "with_consensus_ge3": {
       "total": 163,
@@ -164,33 +164,33 @@
     "by_reason": {
       "filter": {
         "total": 1357,
-        "resolved": 1283,
-        "pending": 61,
+        "resolved": 1284,
+        "pending": 60,
         "expired": 13,
         "tp_hit": 821,
-        "sl_hit": 462,
-        "win_rate": 0.6399,
-        "ev_per_trade": 0.1198
+        "sl_hit": 463,
+        "win_rate": 0.6394,
+        "ev_per_trade": 0.1189
       },
       "filter_ok": {
         "total": 248,
-        "resolved": 240,
-        "pending": 6,
+        "resolved": 241,
+        "pending": 5,
         "expired": 2,
         "tp_hit": 188,
-        "sl_hit": 52,
-        "win_rate": 0.7833,
-        "ev_per_trade": 0.3708
+        "sl_hit": 53,
+        "win_rate": 0.7801,
+        "ev_per_trade": 0.3652
       },
       "low_confidence": {
         "total": 3366,
-        "resolved": 2923,
-        "pending": 436,
+        "resolved": 2922,
+        "pending": 437,
         "expired": 7,
         "tp_hit": 1710,
-        "sl_hit": 1213,
-        "win_rate": 0.585,
-        "ev_per_trade": 0.0237
+        "sl_hit": 1212,
+        "win_rate": 0.5852,
+        "ev_per_trade": 0.0241
       },
       "open_position": {
         "total": 10,

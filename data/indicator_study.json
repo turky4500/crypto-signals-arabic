@@ -1,22 +1,5 @@
 [
   {
-    "signature": "SPKUSDT|macd|1796223600000",
-    "symbol": "SPKUSDT",
-    "indicator": "macd",
-    "entry": "0.013413",
-    "sl": "0.012389",
-    "tp": "0.014181",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796223600000,
-    "signal_close_ms": 1796227199999,
-    "deadline_ms": 1796831999999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796270399999,
-    "hit_price": 0.014181,
-    "created_ms": 1796227633432,
-    "source": "simulation"
-  },
-  {
     "signature": "SPKUSDT|adx|1796223600000",
     "symbol": "SPKUSDT",
     "indicator": "adx",
@@ -49922,9 +49905,9 @@
     "signal_open_ms": 1796263200000,
     "signal_close_ms": 1796266799999,
     "deadline_ms": 1796871599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796300359913,
+    "hit_price": 0.10191,
     "created_ms": 1796267116682,
     "source": "simulation"
   },
@@ -49939,9 +49922,9 @@
     "signal_open_ms": 1796263200000,
     "signal_close_ms": 1796266799999,
     "deadline_ms": 1796871599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796300359913,
+    "hit_price": 0.10191,
     "created_ms": 1796267116682,
     "source": "simulation"
   },
@@ -65460,9 +65443,9 @@
     "signal_open_ms": 1796277600000,
     "signal_close_ms": 1796281199999,
     "deadline_ms": 1796885999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796300359913,
+    "hit_price": 0.10204,
     "created_ms": 1796281518318,
     "source": "simulation"
   },
@@ -84449,9 +84432,9 @@
     "signal_open_ms": 1796295600000,
     "signal_close_ms": 1796299199999,
     "deadline_ms": 1796903999999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796300359913,
+    "hit_price": 19.53,
     "created_ms": 1796299588700,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796300189593,
+    "source": "simulation"
+  },
+  {
+    "signature": "GLMUSDT|bollinger|1796295600000",
+    "symbol": "GLMUSDT",
+    "indicator": "bollinger",
+    "entry": "0.0879",
+    "sl": "0.0854",
+    "tp": "0.0897",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796295600000,
+    "signal_close_ms": 1796299199999,
+    "deadline_ms": 1796903999999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796300420706,
     "source": "simulation"
   }
 ]
