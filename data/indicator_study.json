@@ -1,22 +1,5 @@
 [
   {
-    "signature": "KORUBUSDT|adx|1796209200000",
-    "symbol": "KORUBUSDT",
-    "indicator": "adx",
-    "entry": "7.56",
-    "sl": "7.16",
-    "tp": "7.86",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796209200000,
-    "signal_close_ms": 1796212799999,
-    "deadline_ms": 1796817599999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796222961139,
-    "hit_price": 7.86,
-    "created_ms": 1796213130170,
-    "source": "simulation"
-  },
-  {
     "signature": "LINEAUSDT|adx|1796209200000",
     "symbol": "LINEAUSDT",
     "indicator": "adx",
@@ -56263,9 +56246,9 @@
     "signal_open_ms": 1796248800000,
     "signal_close_ms": 1796252399999,
     "deadline_ms": 1796857199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796276960231,
+    "hit_price": 44.97,
     "created_ms": 1796252809755,
     "source": "simulation"
   },
@@ -56280,9 +56263,9 @@
     "signal_open_ms": 1796248800000,
     "signal_close_ms": 1796252399999,
     "deadline_ms": 1796857199999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796276960231,
+    "hit_price": 44.97,
     "created_ms": 1796252809755,
     "source": "simulation"
   },
@@ -81967,9 +81950,9 @@
     "signal_open_ms": 1796270400000,
     "signal_close_ms": 1796273999999,
     "deadline_ms": 1796878799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796276960231,
+    "hit_price": 0.01596,
     "created_ms": 1796274299027,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796275805519,
+    "source": "simulation"
+  },
+  {
+    "signature": "OGNUSDT|macd|1796270400000",
+    "symbol": "OGNUSDT",
+    "indicator": "macd",
+    "entry": "0.01831",
+    "sl": "0.01807",
+    "tp": "0.01849",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796270400000,
+    "signal_close_ms": 1796273999999,
+    "deadline_ms": 1796878799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796277042910,
     "source": "simulation"
   }
 ]
