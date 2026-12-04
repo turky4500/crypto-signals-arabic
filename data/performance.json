@@ -10588,9 +10588,9 @@
     "signal_open_ms": 1796306400000,
     "signal_close_ms": 1796309999999,
     "deadline_ms": 1796914799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "sl_hit",
+    "resolved_at_ms": 1796414399999,
+    "hit_price": 0.3421,
     "created_ms": 1796310444524,
     "filtered": true,
     "whatsapp_status": "sent",
@@ -12207,7 +12207,10 @@
     "hit_price": null,
     "created_ms": 1796389618191,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796414669624,
+    "sl_touch_low": 284.09,
+    "sl_touch_notified": true
   },
   {
     "signature": "METABUSDT|supertrend|BUY|1796385600000",
