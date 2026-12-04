@@ -10872,7 +10872,10 @@
     "hit_price": null,
     "created_ms": 1796314109751,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796371199999,
+    "sl_touch_low": 0.01448,
+    "sl_touch_notified": true
   },
   {
     "signature": "ACHUSDT|supertrend|BUY|1796310000000",
@@ -11019,7 +11022,10 @@
     "hit_price": null,
     "created_ms": 1796314122414,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796371199999,
+    "sl_touch_low": 2.033,
+    "sl_touch_notified": true
   },
   {
     "signature": "ASTRUSDT|supertrend|BUY|1796310000000",
@@ -11233,9 +11239,9 @@
     "signal_open_ms": 1796310000000,
     "signal_close_ms": 1796313599999,
     "deadline_ms": 1796918399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "sl_hit",
+    "resolved_at_ms": 1796371199999,
+    "hit_price": 0.0921,
     "created_ms": 1796314160567,
     "filtered": true,
     "whatsapp_status": "failed",
