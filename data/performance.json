@@ -11031,7 +11031,10 @@
     "hit_price": null,
     "created_ms": 1796314123163,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 5.806,
+    "sl_touch_notified": true
   },
   {
     "signature": "AVNTUSDT|supertrend|BUY|1796310000000",
@@ -11112,7 +11115,10 @@
     "hit_price": null,
     "created_ms": 1796314130887,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 0.1956,
+    "sl_touch_notified": true
   },
   {
     "signature": "C98USDT|supertrend|BUY|1796310000000",
@@ -11232,7 +11238,10 @@
     "hit_price": null,
     "created_ms": 1796314170127,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 0.175,
+    "sl_touch_notified": true
   },
   {
     "signature": "DASHUSDT|supertrend|BUY|1796310000000",
@@ -11268,7 +11277,10 @@
     "hit_price": null,
     "created_ms": 1796314170476,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 0.05267,
+    "sl_touch_notified": true
   },
   {
     "signature": "DOTUSDT|supertrend|BUY|1796310000000",
@@ -11367,7 +11379,10 @@
     "hit_price": null,
     "created_ms": 1796314175465,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 0.1763,
+    "sl_touch_notified": true
   },
   {
     "signature": "GALAUSDT|supertrend|BUY|1796310000000",
@@ -11380,9 +11395,9 @@
     "signal_open_ms": 1796310000000,
     "signal_close_ms": 1796313599999,
     "deadline_ms": 1796918399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "sl_hit",
+    "resolved_at_ms": 1796417999999,
+    "hit_price": 0.001267,
     "created_ms": 1796314175627,
     "filtered": true,
     "whatsapp_status": "sent",
@@ -11841,7 +11856,10 @@
     "hit_price": null,
     "created_ms": 1796314244585,
     "filtered": true,
-    "whatsapp_status": "sent"
+    "whatsapp_status": "sent",
+    "sl_touch_ms": 1796417999999,
+    "sl_touch_low": 0.5963,
+    "sl_touch_notified": true
   },
   {
     "signature": "SYRUPUSDT|supertrend|BUY|1796310000000",
@@ -12290,6 +12308,24 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796411222869,
+    "filtered": true,
+    "whatsapp_status": "sent"
+  },
+  {
+    "signature": "MOVRUSDT|supertrend|BUY|1796414400000",
+    "symbol": "MOVRUSDT",
+    "indicator": "supertrend",
+    "entry": "0.775",
+    "sl": "0.686",
+    "tp": "0.841",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796414400000,
+    "signal_close_ms": 1796417999999,
+    "deadline_ms": 1797022799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796418968753,
     "filtered": true,
     "whatsapp_status": "sent"
   }
