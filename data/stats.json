@@ -1,33 +1,33 @@
 {
   "monitored_symbols": 505,
-  "signals_today": 1,
-  "supertrend_today": 1,
+  "signals_today": 2,
+  "supertrend_today": 2,
   "ai_today": 0,
   "strong_today": 0,
   "bollinger_today": 0,
   "last_signal": {
-    "symbol": "EULUSDT",
+    "symbol": "VANAUSDT",
     "indicator": "supertrend",
     "signal_type": "BUY",
-    "candle_open_ms": 1796436000000,
-    "candle_close_ms": 1796439599999,
-    "signal_price": 0.758,
-    "entry": "0.758",
-    "sl": "0.617",
-    "tp": "0.863",
+    "candle_open_ms": 1796450400000,
+    "candle_close_ms": 1796453999999,
+    "signal_price": 0.595,
+    "entry": "0.595",
+    "sl": "0.515",
+    "tp": "0.655",
     "rr_ratio": 0.75,
-    "confidence": 0.6334,
+    "confidence": 0.7369,
     "ema_trend": "bearish",
-    "volume_ok": false,
-    "time_text": "5:59 صباحًا",
-    "created_at_ms": 1796439991611,
+    "volume_ok": true,
+    "time_text": "9:59 صباحًا",
+    "created_at_ms": 1796454410773,
     "whatsapp_status": "sent",
-    "whatsapp_sent_at": 1796439991611,
+    "whatsapp_sent_at": 1796454410773,
     "filter_rejected": false,
     "filter_info": {
-      "h4_ret5": -11.62,
+      "h4_ret5": -2.73,
       "h4_ret5_min": null,
-      "h1_rsi": 43.8,
+      "h1_rsi": 54.3,
       "h1_rsi_max": 55.0,
       "d1_above_ema50": false,
       "h4_in_uptrend": false,
@@ -42,23 +42,23 @@
         "reason": null,
         "checks": {
           "indicator": "supertrend",
-          "confidence": 0.6334,
-          "risk_pct": 18.602
+          "confidence": 0.7369,
+          "risk_pct": 13.445
         }
       }
     },
-    "signature": "EULUSDT|supertrend|BUY|1796436000000"
+    "signature": "VANAUSDT|supertrend|BUY|1796450400000"
   },
-  "last_check": 1796453951581,
+  "last_check": 1796454249796,
   "data_date": "2026-12-05",
   "filter_meta": {
     "enabled": true,
     "activated_ms": 1789124605224,
     "filtered_stats": {
-      "total": 642,
+      "total": 643,
       "tp_hit": 377,
       "sl_hit": 257,
-      "pending": 2,
+      "pending": 3,
       "expired": 6,
       "win_rate": 59.5,
       "activated_ms": 1789124605224
@@ -68,73 +68,73 @@
     "enabled": true,
     "stats": {
       "ichimoku": {
-        "total": 504,
-        "tp_hit": 183,
-        "sl_hit": 264,
-        "pending": 57,
+        "total": 493,
+        "tp_hit": 175,
+        "sl_hit": 258,
+        "pending": 60,
         "expired": 0,
-        "win_rate": 40.9
+        "win_rate": 40.4
       },
       "awesome": {
-        "total": 184,
+        "total": 179,
         "tp_hit": 50,
-        "sl_hit": 121,
-        "pending": 13,
+        "sl_hit": 115,
+        "pending": 14,
         "expired": 0,
-        "win_rate": 29.2
+        "win_rate": 30.3
       },
       "macd": {
-        "total": 632,
+        "total": 665,
         "tp_hit": 100,
-        "sl_hit": 432,
-        "pending": 100,
+        "sl_hit": 430,
+        "pending": 135,
         "expired": 0,
-        "win_rate": 18.8
+        "win_rate": 18.9
       },
       "bollinger": {
-        "total": 864,
-        "tp_hit": 131,
+        "total": 863,
+        "tp_hit": 132,
         "sl_hit": 348,
-        "pending": 385,
+        "pending": 383,
         "expired": 0,
-        "win_rate": 27.3
+        "win_rate": 27.5
       },
       "rsi50": {
-        "total": 583,
+        "total": 588,
         "tp_hit": 112,
-        "sl_hit": 415,
-        "pending": 56,
+        "sl_hit": 413,
+        "pending": 63,
         "expired": 0,
         "win_rate": 21.3
       },
       "adx": {
-        "total": 2233,
-        "tp_hit": 798,
-        "sl_hit": 1118,
-        "pending": 317,
+        "total": 2212,
+        "tp_hit": 772,
+        "sl_hit": 1093,
+        "pending": 347,
         "expired": 0,
-        "win_rate": 41.6
+        "win_rate": 41.4
       }
     }
   },
   "candidate_study": {
     "enabled": true,
-    "added_this_run": 0,
+    "added_this_run": 4,
     "total": 5000,
     "no_filter": {
       "total": 5000,
-      "resolved": 4579,
-      "pending": 420,
+      "resolved": 4577,
+      "pending": 422,
       "expired": 1,
-      "tp_hit": 2399,
-      "sl_hit": 2180,
+      "tp_hit": 2398,
+      "sl_hit": 2179,
       "win_rate": 0.5239,
       "ev_per_trade": -0.0832
     },
     "with_filter": {
-      "total": 241,
+      "total": 242,
       "resolved": 239,
-      "pending": 2,
+      "pending": 3,
       "expired": 0,
       "tp_hit": 120,
       "sl_hit": 119,
@@ -142,30 +142,30 @@
       "ev_per_trade": -0.1213
     },
     "with_consensus_ge3": {
-      "total": 133,
-      "resolved": 132,
+      "total": 132,
+      "resolved": 131,
       "pending": 1,
       "expired": 0,
-      "tp_hit": 84,
+      "tp_hit": 83,
       "sl_hit": 48,
-      "win_rate": 0.6364,
-      "ev_per_trade": 0.1137
+      "win_rate": 0.6336,
+      "ev_per_trade": 0.1088
     },
     "blocked": {
-      "total": 4759,
-      "resolved": 4340,
-      "pending": 418,
+      "total": 4758,
+      "resolved": 4338,
+      "pending": 419,
       "expired": 1,
-      "tp_hit": 2279,
-      "sl_hit": 2061,
+      "tp_hit": 2278,
+      "sl_hit": 2060,
       "win_rate": 0.5251,
       "ev_per_trade": -0.0811
     },
     "by_reason": {
       "filter": {
-        "total": 1049,
+        "total": 1050,
         "resolved": 1028,
-        "pending": 20,
+        "pending": 21,
         "expired": 1,
         "tp_hit": 561,
         "sl_hit": 467,
@@ -173,9 +173,9 @@
         "ev_per_trade": -0.045
       },
       "filter_ok": {
-        "total": 241,
+        "total": 242,
         "resolved": 239,
-        "pending": 2,
+        "pending": 3,
         "expired": 0,
         "tp_hit": 120,
         "sl_hit": 119,
@@ -183,12 +183,12 @@
         "ev_per_trade": -0.1213
       },
       "low_confidence": {
-        "total": 3686,
-        "resolved": 3290,
+        "total": 3684,
+        "resolved": 3288,
         "pending": 396,
         "expired": 0,
-        "tp_hit": 1704,
-        "sl_hit": 1586,
+        "tp_hit": 1703,
+        "sl_hit": 1585,
         "win_rate": 0.5179,
         "ev_per_trade": -0.0937
       },
