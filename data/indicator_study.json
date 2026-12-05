@@ -1,22 +1,5 @@
 [
   {
-    "signature": "JOEUSDT|rsi50|1796331600000",
-    "symbol": "JOEUSDT",
-    "indicator": "rsi50",
-    "entry": "0.0187",
-    "sl": "0.0176",
-    "tp": "0.0195",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796331600000,
-    "signal_close_ms": 1796335199999,
-    "deadline_ms": 1796939999999,
-    "status": "sl_hit",
-    "resolved_at_ms": 1796417999999,
-    "hit_price": 0.0175,
-    "created_ms": 1796335525146,
-    "source": "simulation"
-  },
-  {
     "signature": "JOEUSDT|adx|1796331600000",
     "symbol": "JOEUSDT",
     "indicator": "adx",
@@ -75643,9 +75626,9 @@
     "signal_open_ms": 1796450400000,
     "signal_close_ms": 1796453999999,
     "deadline_ms": 1797058799999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796475268482,
+    "hit_price": 19.97,
     "created_ms": 1796454397953,
     "source": "simulation"
   },
@@ -82579,9 +82562,9 @@
     "signal_open_ms": 1796461200000,
     "signal_close_ms": 1796464799999,
     "deadline_ms": 1797069599999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796475268482,
+    "hit_price": 19.97,
     "created_ms": 1796465182062,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796472417710,
+    "source": "simulation"
+  },
+  {
+    "signature": "XNOUSDT|adx|1796468400000",
+    "symbol": "XNOUSDT",
+    "indicator": "adx",
+    "entry": "0.241",
+    "sl": "0.225",
+    "tp": "0.253",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796468400000,
+    "signal_close_ms": 1796471999999,
+    "deadline_ms": 1797076799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796475392162,
     "source": "simulation"
   }
 ]
