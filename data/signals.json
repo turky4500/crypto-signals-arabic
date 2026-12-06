@@ -52523,5 +52523,49 @@
       }
     },
     "signature": "POWRUSDT|supertrend|BUY|1796504400000"
+  },
+  {
+    "symbol": "KGSTUSDT",
+    "indicator": "ai",
+    "signal_type": "BUY",
+    "candle_open_ms": 1796558400000,
+    "candle_close_ms": 1796561999999,
+    "signal_price": 0.011255,
+    "entry": "0.011255",
+    "sl": "0.011222",
+    "tp": "0.011279",
+    "rr_ratio": 0.75,
+    "confidence": 0.7182,
+    "ema_trend": "bullish",
+    "volume_ok": true,
+    "time_text": "3:59 مساءً",
+    "created_at_ms": 1796562475561,
+    "whatsapp_status": "sent",
+    "whatsapp_sent_at": 1796562475561,
+    "filter_rejected": false,
+    "filter_info": {
+      "h4_ret5": 0.12,
+      "h4_ret5_min": null,
+      "h1_rsi": 51.4,
+      "h1_rsi_max": 55.0,
+      "d1_above_ema50": false,
+      "h4_in_uptrend": true,
+      "require_d1_above": false,
+      "require_d1_below": true,
+      "require_h4_uptrend": false,
+      "h4_ret5_ok": true,
+      "h1_rsi_ok": true,
+      "accepted": true,
+      "quality": {
+        "passed": true,
+        "reason": null,
+        "checks": {
+          "indicator": "ai",
+          "confidence": 0.7182,
+          "risk_pct": 0.293
+        }
+      }
+    },
+    "signature": "KGSTUSDT|ai|BUY|1796558400000"
   }
 ]
