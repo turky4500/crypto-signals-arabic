@@ -1,22 +1,5 @@
 [
   {
-    "signature": "MEMEUSDT|macd|1796443200000",
-    "symbol": "MEMEUSDT",
-    "indicator": "macd",
-    "entry": "0.000334",
-    "sl": "0.000305",
-    "tp": "0.000355",
-    "rr_ratio": 0.75,
-    "signal_open_ms": 1796443200000,
-    "signal_close_ms": 1796446799999,
-    "deadline_ms": 1797051599999,
-    "status": "tp_hit",
-    "resolved_at_ms": 1796456063830,
-    "hit_price": 0.000355,
-    "created_ms": 1796447150660,
-    "source": "simulation"
-  },
-  {
     "signature": "METABUSDT|adx|1796443200000",
     "symbol": "METABUSDT",
     "indicator": "adx",
@@ -21345,9 +21328,9 @@
     "signal_open_ms": 1796490000000,
     "signal_close_ms": 1796493599999,
     "deadline_ms": 1797098399999,
-    "status": "pending",
-    "resolved_at_ms": null,
-    "hit_price": null,
+    "status": "tp_hit",
+    "resolved_at_ms": 1796561999999,
+    "hit_price": 0.00538,
     "created_ms": 1796493952588,
     "source": "simulation"
   },
@@ -84997,6 +84980,23 @@
     "resolved_at_ms": null,
     "hit_price": null,
     "created_ms": 1796562472137,
+    "source": "simulation"
+  },
+  {
+    "signature": "MAVUSDT|adx|1796558400000",
+    "symbol": "MAVUSDT",
+    "indicator": "adx",
+    "entry": "0.00535",
+    "sl": "0.00511",
+    "tp": "0.00553",
+    "rr_ratio": 0.75,
+    "signal_open_ms": 1796558400000,
+    "signal_close_ms": 1796561999999,
+    "deadline_ms": 1797166799999,
+    "status": "pending",
+    "resolved_at_ms": null,
+    "hit_price": null,
+    "created_ms": 1796564770038,
     "source": "simulation"
   }
 ]
